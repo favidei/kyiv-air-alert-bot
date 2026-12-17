@@ -25,7 +25,7 @@ The script polls a small country-wide change counter every 15 seconds. When the 
 ## Install
  
 ```bash
-git clone https://github.com/Avidei/kyiv-air-alert-bot.git
+git clone https://github.com/favidei/kyiv-air-alert-bot.git
 cd kyiv-air-alert-bot
 python3 -m venv .venv
 source .venv/bin/activate
